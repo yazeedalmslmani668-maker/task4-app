@@ -1,0 +1,4 @@
+<h3>Item ID: {{ id }}</h3>
+<a [routerLink]="['details']">Details</a> |
+<a [routerLink]="['list']" [queryParams]="{list: 1, enable: true}">List</a>
+<router-outlet></router-outlet>
